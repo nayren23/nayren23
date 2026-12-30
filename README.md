@@ -1,254 +1,106 @@
-<h1 align='center' > Hello 👋 I'm Nayren 👨‍💻</h1>
 
-<p align='center'>
-  Apprentice Network and Security Engineer
+<h1 align="center">Hi, I'm Rayan Chouchane 👋</h1>
+
+<p align="center">
+  <strong>DevSecOps | Infrastructure Automation & Security</strong>
 </p>
 
-<p align="justify">
-Passionate about new technologies 🚀💻.
+<p align="center">
+  <a href="https://rayanchouchane.com">
+    <img src="https://img.shields.io/badge/Portfolio-12345A?style=for-the-badge" alt="Portfolio">
+  </a>
+  <a href="https://www.linkedin.com/in/rayan-chouchane/">
+    <img src="https://img.shields.io/badge/LinkedIn-24649A?style=for-the-badge" alt="LinkedIn">
+  </a>
+</p>
 
-An avid gym weightlifter 🏋️ and climbing enthusiast 🧗, I find the balance between the power of technology and physical strength.</p>
+## 👨‍💻 About me
 
+I'm a final-year Network and Security engineering student
+at EFREI Paris, with professional apprenticeship experience
+since 2022 in software development, systems administration
+and infrastructure security.
 
-## My favorite tools and technologies ⚙️
+My professional experience includes modernising critical
+infrastructure, automating software deployments, hardening
+Linux systems and integrating security controls into CI/CD
+pipelines.
 
-> Tools and technologies that I have worked with and am interested in
+I enjoy exploring cloud-native technologies, infrastructure
+automation and open-source projects.
 
+## ⚙️ Technical focus
 
-<table>
-  <tr>
-      <td align="center" width="96">
-      <a href="#macropower-tech">
-        <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="python" width="65" height="65" />
-      </a>
-      <br>Python
-    </td>
-            <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=php" width="48" height="48" alt="php" />
-      <br>Php
-    </td>
-            <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/java-icon.svg" alt="java" width="65" height="65" />
-      <br>Java
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=c" alt="c" width="65" height="65" />
-      <br>C
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="js" width="65" height="65" />
-      <br>Javascript
-    </td>
-        <td align="center"  width="96">
-        <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML" />
-      <br>HTML
-    </td>
-        <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="css" />
-      <br>CSS
-    </td>
-        <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=jquery" width="48" height="48" alt="jquery" />
-      <br>JQuery
-    </td>
-        <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="ts" width="65" height="65" />
-      <br>TS
-    </td>
-        <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=androidstudio" width="48" height="48" alt="android studio" />
-      <br>Android Studio
-    </td>
-  </tr>
-  <tr>
-   <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="mysql" width="65" height="65" />
-      <br>MySQL
-    </td>
-        <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="postgres" />
-      <br>PostgreSQL
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=sqlite" width="40" height="40" alt="sqlite" />
-      <br>Sqlite
-    </td>
-        <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48" alt="mongodb" />
-      <br>Mongodb
-    </td>
-        <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=githubactions" width="48" height="48" alt="github actions" />
-      <br>Github Actions
-    </td>
-        <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/docker-icon.svg" width="65" height="65" alt="docker API" />
-      <br>Docker
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/github-icon.svg" width="65" height="65" alt="GitHub" />
-    <br>Github
-    </td>
-        <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" />
-      <br>Git
-    </td>
-    <td align="center"  width="96">
-        <img src="https://skillicons.dev/icons?i=gitlab" width="48" height="48" alt="GitLab" />
-      <br>GitLab
-    </td>
-        <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=postman" width="48" height="48" alt="Postman" />
-      <br>Postman
-    </td>
-    </tr>
-    <tr>
-        <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=symfony" width="48" height="48" alt="symfony" />
-      <br>Symfony
-    </td>
-        <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=angular" width="48" height="48" alt="angular" />
-      <br>Angular
-    </td>
-        <td align="center"  width="96">
-        <img src="https://skillicons.dev/icons?i=bootstrap" width="48" height="48" alt="bootstrap" />
-      <br>Bootstrap
-    </td>
-        <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=flask" width="48" height="48" alt="flask" />
-      <br>Flask
-    </td>
-            <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=svelte" width="48" height="48" alt="svelte" />
-      <br>Svelte
-    </td>
-        <td align="center" width="96">
-    <img src="https://techstack-generator.vercel.app/restapi-icon.svg" width="65" height="65" alt="Rest API" />
-          <br>Restapi
-    </td>
-        <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=codepen" width="48" height="48" alt="codepen" />
-      <br>Codepen
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/nginx-icon.svg" alt="nginx" width="50" height="50" />
-      <br>Nginx
-    </td>
-        <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=redis" width="48" height="48" alt="Redis" />
-      <br>Redis
-    </td>
-            <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=gcp" width="48" height="48" alt="gcp" />
-      <br>GCP
-    </td>
+| Domain | Technologies |
+|---|---|
+| Cloud & Infrastructure | AWS, Docker, Kubernetes, VMware ESXi, Hyper-V, Cloudflare |
+| Infrastructure as Code | Ansible, Terraform, OpenTofu, Python |
+| CI/CD & Software Security | Jenkins, GitHub Actions, SonarQube, Trivy, CodeQL, Hadolint |
+| Systems & Networking | Linux, Windows, Active Directory, LDAP, pfSense, IPsec |
+| Security & IAM | Wazuh, Keycloak, OpenBao, WAF |
+| Observability | Prometheus, Grafana |
+| Databases | PostgreSQL, MariaDB Galera, Redis |
 
-  <tr>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux" />
-      <br>Linux
-    </td>
-        <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=windows" width="48" height="48" alt="windows" />
-      <br>Windows
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=discord" width="48" height="48" alt="discord" />
-      <br>Discord
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=eclipse" width="48" height="48" alt="eclipse" />
-      <br>Eclipse
-    </td>
-          <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="vscode" />
-      <br>Vscode
-    </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=idea" width="48" height="48" alt="idea" />
-      <br>IntelliJ
-    </td>
-    <td align="center" width="96">
-        <img src="https://bruhin.software/img/logos/pytest.svg" width="40" height="40" alt="pytest" />
-      <br>Pytest
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=md" width="48" height="48" alt="md" />
-      <br>Md
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=stackoverflow" width="40" height="40" alt="stackoverflow" />
-      <br>Stack overflow
-    </td>
-        <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=spring" width="48" height="48" alt="spring" />
-        <br>Spring
-  </tr>
-  <tr>
- <tr>
- </tr>
-</table>
+## 🚀 Featured projects
 
-## Github stats 📊
+### [KuberWeaver](https://github.com/KuberWeaver/kuberweaver)
 
-<details>
-  <summary>GitHub Profile Stats 💻</summary>
-  <br/>
-    <a href="https://github.com/nayren23/github-readme-stats"><img alt="nayren23's Github Stats" src="https://github-readme-stats.vercel.app/api/?username=nayren23&show_icons=true&count_private=true&theme=default&hide_border=true&bg_color=fff&title_color=00E676&icon_color=00E676" height="192px"/></a>
-  <a href="https://github.com/anuraghazra/github-readme-stats"><img alt="nayren23's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nayren23&langs_count=8&layout=compact&theme=default&hide_border=true&bg_color=fff&title_color=000&icon_color=000&hide=Jupyter%20Notebook" height="192px"/></a>
-  <br/>
-</details>
+![Status](https://img.shields.io/badge/Status-In_development-24649A?style=flat-square)
 
+**Engineering team project | DevSecOps lead**
 
+A self-hosted infrastructure automation platform designed
+to simplify environment provisioning with access control,
+human approval and deployment traceability.
 
-<details>
-  <summary>Activity Graph 📈</summary>
-  <br/>
+My contributions focus on repository security, CI/CD automation
+and reproducible development environments.
 
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=nayren23&bg_color=ffffff&color=000000&line=04e61b&point=403d3d&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+- [Repository security controls](https://github.com/KuberWeaver/kuberweaver/pull/46)
+- [Local development environment](https://github.com/KuberWeaver/kuberweaver/pull/45)
 
-</details>
+### [SPop](https://github.com/SPop-FR/SPop)
 
+![Status](https://img.shields.io/badge/Status-In_development-24649A?style=flat-square)
 
-<details>
-  <summary>Profile Views 👁️️</summary>
-  <br/>
-  <img src="https://komarev.com/ghpvc/?username=nayren23&label=PROFILE+VIEWS&style=for-the-badge&color=brightgreen">
+**Project initiator & contributor**
 
-</details>
+An open-source application for managing street outreach
+operations at Secours Populaire Français, designed around
+data minimisation, access control and auditability.
 
+I initiated the project and contributed to its application
+architecture, CI/CD workflows and security-oriented design.
 
-<details>
-  <summary>Extra Pins 📌</summary>
-  <br/>
-  <a href="https://github.com/nayren23/UniRide-DEPLOYMENT">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=nayren23&repo=UniRide-DEPLOYMENT&theme=dark" />
-</a>
-  <br/>
-  <br/>
- 
-   <a href="https://github.com/DUT-Info-Montreuil/A2Z">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=nayren23&repo=A2Z&theme=dark" />
-</a>
-  <br/>
-  <br/>
- 
-   <a href="https://github.com/nayren23/CashControl">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=nayren23&repo=CashControl&theme=dark" />
- </a>
+- [Initial implementation](https://github.com/SPop-FR/SPop/pull/1)
 
+### [UniRide](https://github.com/nayren23/UniRide-DEPLOYMENT)
 
-   <br/>
-  <br/>
- 
-   <a href="https://github.com/nayren23/nayren23.github.io">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=nayren23&repo=nayren23.github.io&theme=dark" />
- </a>
- 
-</details>
+![Status](https://img.shields.io/badge/Status-Local_demo-24649A?style=flat-square)
 
+**Academic project for a partner university**
 
-## GitHub Profile Trophy 🏆
+A student carpooling application developed during my
+computer science degree.
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=nayren23&row=1&margin-w=40)](https://github.com/ryo-ma/github-profile-trophy)
+My contributions covered full-stack development,
+CI/CD automation and Docker deployment hardening.
+
+- [Deployment](https://github.com/nayren23/UniRide-DEPLOYMENT)
+- [Deployment hardening](https://github.com/nayren23/UniRide-DEPLOYMENT/pull/5)
+- [Backend](https://github.com/nayren23/UniRide-SME)
+- [Frontend](https://github.com/nayren23/UniRide-SApp)
+
+## 🎓 Certifications & achievements
+
+- **Stormshield CSNA** (2026)
+- Preparing for AWS Certified Solutions Architect - Associate (SAA-C03)
+- **Winner of the EFREI x TRINAPS Hackathon** (2025):
+  energy monitoring prototype using Prometheus and Grafana.
+
+## 🌱 Beyond technology
+
+I've been volunteering with Secours Populaire Français
+since 2024, participating in street outreach operations.
+
+Outside of tech, I enjoy strength training and climbing.
